@@ -1,0 +1,17 @@
+{
+  "name": "three-tier-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "express": "^4.0.0",
+    "mysql2": "^3.0.0"
+  }
+}
